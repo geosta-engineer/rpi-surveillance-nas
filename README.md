@@ -1,6 +1,6 @@
 # 📷 Raspberry Pi Surveillance & NAS
 
-> 🔒 **Source code is private.** This repository is a project showcase only. For inquiries, visit [my portfolio](https://geosta-engineer.github.io/gs-portfolio/) or contact giorgos.stavaras@gmail.com
+> 🔒 **Source code is private.** This repository is a project showcase only. For inquiries, visit [my portfolio](https://gstavaras.com/) or contact giorgos@gstavaras.com
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.x-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
@@ -63,4 +63,4 @@ A lean, self-hosted surveillance and NAS solution running entirely on a Raspberr
 
 ## 📬 Contact
 
-Built by [Giorgos Stavaras](https://geosta-engineer.github.io/gs-portfolio/)
+Built by [Giorgos Stavaras](https://gstavaras.com/)
