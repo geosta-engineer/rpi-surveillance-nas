@@ -1,6 +1,6 @@
 # 📷 Raspberry Pi Surveillance & NAS
 
-> 🔒 **Source code is private.** This repository is a project showcase only. For inquiries, visit [my portfolio](https://gstavaras.com/) or contact giorgos@gstavaras.com
+> 🔒 **Source code is private.** This repository is a project showcase only. For inquiries, visit [my portfolio](https://gstavaras.com/) or contact info@gstavaras.com
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.x-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
